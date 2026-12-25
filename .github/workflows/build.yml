@@ -14,10 +14,10 @@ jobs:
           gradle-version: '8.7'
       - run: |
           mkdir -p /tmp/b
-          unzip -o AhmadMusic-v4.zip -d /tmp/b
+          unzip -o AhmadMusic-v5.zip -d /tmp/b
           cd /tmp/b/PulseMusicPlayer
           gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: AhmadMusic-v4-APK
+          name: AhmadMusic-v5-APK
           path: /tmp/b/PulseMusicPlayer/app/build/outputs/apk/debug/app-debug.apk
